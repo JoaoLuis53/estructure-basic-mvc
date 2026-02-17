@@ -1,6 +1,7 @@
 <?php
 
-require_once __DIR__ . '/../core/Controller.php';
+use Controller;
+
 
 class HttpErrorController extends Controller
 {

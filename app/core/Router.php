@@ -1,8 +1,8 @@
 <?php
-require_once('../app/controllers/HomeController.php');
-require_once('../app/controllers/NoticiasController.php');
-require_once('../app/controllers/errors/HttpErrorController.php');
 
+use HttpErrorController;
+
+require_once('../app/controllers/HomeController.php');
 class Router
 {
     public function dispatch($url)
