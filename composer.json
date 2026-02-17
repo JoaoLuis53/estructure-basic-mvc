@@ -1,0 +1,11 @@
+{
+    "name": "jluis/mvc",
+    "description": "MVC Structure",
+    "authors": [
+        {
+            "name": "João Luis Borges Lima",
+            "email": "joaoluisborgeslima@gmail.com"
+        }
+    ],
+    "require": {}
+}
