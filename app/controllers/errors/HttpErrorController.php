@@ -1,17 +1,18 @@
 <?php
 
-use Controller;
+namespace App\Controllers\Errors;
 
+use App\core\Controller;
 
 class HttpErrorController extends Controller
 {
-    public function NotFound()
+    public function notFound()
     {
         http_response_code(404);
         $this->view('errors/404');
     }
 
-    public function InternalServerError()
+    public function internalServerError()
     {
         http_response_code(500);
         $this->view('errors/500');
